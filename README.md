@@ -17,21 +17,21 @@ https://github.com/user-attachments/assets/fc457291-31c4-4770-bcf3-b4710aa65fc4
 
 ## BacFlux metro map
 
-**BacFlux v2.2.0** · 2 min 31 s
+**BacFlux v2.3.0** · 3 min 37 s
 
 Choose a line for Illumina reads, Nanopore reads, a hybrid run or an existing bacterial assembly. Follow it through genome quality checks, annotation and reporting, with optional branches for resistance gene mobility and ecological trait prediction.
 
-https://github.com/user-attachments/assets/5dcfe775-b087-47cf-8e7d-83cc25fbc0ce
+[![Watch the BacFlux v2.3.0 workflow animation](docs/assets/bacflux-poster.jpg)](https://ilivius.github.io/iLivius/bacflux/)
 
-[Chapters and loop controls](https://ilivius.github.io/iLivius/bacflux/) · [Detailed metro map](https://ilivius.github.io/BacFlux/#overview) · [BacFlux repository](https://github.com/iLivius/BacFlux)
+[Chapters and loop controls](https://ilivius.github.io/iLivius/bacflux/) · [Detailed metro map](https://ilivius.github.io/BacFlux/#the-workflow-at-a-glance) · [BacFlux repository](https://github.com/iLivius/BacFlux)
 
 ## Workflows
 
 | Workflow | Start with | What you get | Video |
 | --- | --- | --- | --- |
-| [BacFlux](https://github.com/iLivius/BacFlux) | Bacterial isolate reads or an assembly | A quality-checked, annotated bacterial genome | [Animation · 2:31](#bacflux-metro-map) |
+| [BacFlux](https://github.com/iLivius/BacFlux) | Bacterial isolate reads or an assembly | A quality-checked, annotated bacterial genome | [Animation · 3:37](#bacflux-metro-map) |
 | [FunFlux](https://github.com/iLivius/FunFlux) | Fungal isolate reads or an assembly | An assembly report and annotated fungal genes | [Animation · 2:36](https://ilivius.github.io/iLivius/videos/#funflux) |
-| [MetaFlux](https://github.com/iLivius/MetaFlux) | Amplicon or shotgun metagenomic reads | Taxonomic profiles of microbial communities | [Animation · 2:23](https://ilivius.github.io/iLivius/videos/#metaflux) |
+| [MetaFlux](https://github.com/iLivius/MetaFlux) | Amplicon or shotgun metagenomic reads | Taxonomic profiles of microbial communities | [Animation · 4:40](https://ilivius.github.io/iLivius/videos/#metaflux) |
 | [TabFlux](https://github.com/iLivius/TabFlux) | A feature table and sample class labels | A classifier and estimates of feature importance | [Case study · 4:32](https://ilivius.github.io/iLivius/videos/#tabflux) |
 
 <details>
@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/5dcfe775-b087-47cf-8e7d-83cc25fbc0ce
 
 **BacFlux metro map**
 
-Livio Antonielli created the animation using GPT-6.2 Sol max, based on the [BacFlux v2.2.0 metro map and documentation](https://ilivius.github.io/BacFlux/#overview).
+Livio Antonielli created the animation using GPT-6.2 Sol max, based on the [BacFlux v2.3.0 metro map and documentation](https://ilivius.github.io/BacFlux/#the-workflow-at-a-glance).
 
 **BioFlux intro**
 

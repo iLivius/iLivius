@@ -3,62 +3,74 @@ const biofluxChapters = {
   "bacflux": [
     [
       0.0,
-      "Opening"
+      "BacFlux"
     ],
     [
-      5.0,
+      6.0,
       "Workflow overview"
     ],
     [
-      14.6,
-      "Four ways in"
+      24.0,
+      "Four ways into BacFlux"
     ],
     [
-      22.4,
-      "Clean and check the reads"
-    ],
-    [
-      34.2,
-      "Build the assembly"
+      33.0,
+      "Check the run before it starts"
     ],
     [
       43.0,
-      "Screen for contamination"
+      "Clean and check the reads"
     ],
     [
-      52.8,
+      54.0,
+      "Match the Medaka model"
+    ],
+    [
+      70.0,
+      "Build and orient the assembly"
+    ],
+    [
+      80.0,
+      "Screen the contigs"
+    ],
+    [
+      93.0,
       "Polish and deliver the genome"
     ],
     [
-      65.6,
+      106.0,
       "Check quality and assign taxonomy"
     ],
     [
-      79.4,
+      120.0,
       "Annotate the genome"
     ],
     [
-      92.2,
+      133.0,
       "Screen for resistance and virulence"
     ],
     [
-      102.0,
+      145.0,
       "Find plasmids and prophages"
     ],
     [
-      111.8,
-      "Assess resistance gene mobility"
+      157.0,
+      "Assess resistance-gene mobility"
     ],
     [
-      121.6,
+      171.0,
       "Predict ecological traits"
     ],
     [
-      134.4,
-      "Read the results"
+      185.0,
+      "Read the results for each strain"
     ],
     [
-      145.0,
+      198.0,
+      "See how the run finished"
+    ],
+    [
+      210.0,
       "BacFlux and BioFlux"
     ]
   ],
@@ -130,48 +142,64 @@ const biofluxChapters = {
       "MetaFlux"
     ],
     [
-      5.0,
+      8.0,
       "Workflow overview"
     ],
     [
-      18.0,
+      26.0,
       "Two ways to profile a sample"
     ],
     [
-      28.0,
-      "Amplicon read preparation"
+      38.0,
+      "Prepare the read pairs"
     ],
     [
-      41.0,
-      "DADA2 and ASV inference"
+      62.0,
+      "Read the quality scores"
     ],
     [
-      54.0,
-      "Six markers and their references"
+      84.0,
+      "Learn the error rates"
     ],
     [
-      69.0,
-      "The COI screens"
+      104.0,
+      "Bring your own error function"
     ],
     [
-      80.0,
-      "Organise 16S variants on a tree"
+      117.0,
+      "Check the model before denoising"
     ],
     [
-      91.0,
-      "Shotgun read preparation"
+      144.0,
+      "Resolve exact sequence variants"
     ],
     [
-      102.0,
-      "Shotgun profilers and Kraken2 + Bracken evidence"
+      156.0,
+      "Six markers, six references"
     ],
     [
-      124.0,
-      "Tables, read tracking and MultiQC"
+      172.0,
+      "Check the COI assignments"
     ],
     [
-      136.0,
-      "From reads to taxonomic profiles"
+      186.0,
+      "Build a 16S ASV tree"
+    ],
+    [
+      199.0,
+      "Clean the shotgun reads"
+    ],
+    [
+      212.0,
+      "Choose a shotgun profiler"
+    ],
+    [
+      250.0,
+      "See where the reads went"
+    ],
+    [
+      270.0,
+      "From sequencing reads to taxonomic profiles"
     ]
   ]
 };
