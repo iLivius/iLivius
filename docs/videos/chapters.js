@@ -201,5 +201,35 @@ const biofluxChapters = {
       270.0,
       "From sequencing reads to taxonomic profiles"
     ]
+  ],
+  "tabflux": [
+    [
+      0.0,
+      "TabFlux"
+    ],
+    [
+      7.1,
+      "Why are microbial profiles hard to learn from?"
+    ],
+    [
+      32.5,
+      "What goes in"
+    ],
+    [
+      57.1,
+      "Can it work on an unseen study?"
+    ],
+    [
+      103.5,
+      "TabPFN-3.5, inside the same evaluation"
+    ],
+    [
+      150.5,
+      "A public example: food metagenomes (cFMD)"
+    ],
+    [
+      243.3,
+      "What comes out"
+    ]
   ]
 };
