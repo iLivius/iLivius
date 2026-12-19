@@ -6,6 +6,21 @@
   </picture>
 </a>
 
+<!-- badges:start -->
+<p>
+<a href="https://doi.org/10.5281/zenodo.11143917"><img alt="BacFlux DOI 10.5281/zenodo.11143917" src="https://img.shields.io/badge/BacFlux-DOI-0a80c0?style=flat-square&labelColor=0e1830"></a>
+<a href="https://doi.org/10.5281/zenodo.13612159"><img alt="FunFlux DOI 10.5281/zenodo.13612159" src="https://img.shields.io/badge/FunFlux-DOI-c2620f?style=flat-square&labelColor=0e1830"></a>
+<a href="https://doi.org/10.5281/zenodo.22876451"><img alt="MetaFlux DOI 10.5281/zenodo.22876451" src="https://img.shields.io/badge/MetaFlux-DOI-0c8a57?style=flat-square&labelColor=0e1830"></a>
+<a href="https://doi.org/10.5281/zenodo.23041257"><img alt="TabFlux DOI 10.5281/zenodo.23041257" src="https://img.shields.io/badge/TabFlux-DOI-7448dc?style=flat-square&labelColor=0e1830"></a>
+<a href="https://snakemake.github.io/"><img alt="Snakemake" src="https://img.shields.io/badge/-Snakemake-0e1830?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTUgNmg3bDcgMTJNMTIgNmwtNyAxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2ZkNmEwIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPGcgZmlsbD0iIzNmZDZhMCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjYiIHI9IjMiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjYiIHI9IjMiLz48Y2lyY2xlIGN4PSI1IiBjeT0iMTgiIHI9IjMiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjE4IiByPSIzIi8%2BPC9nPjwvc3ZnPg%3D%3D"></a>
+<a href="https://www.r-project.org/"><img alt="R" src="https://img.shields.io/badge/-R-0e1830?style=flat-square&logo=r&logoColor=75AADB"></a>
+<a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/-Python-0e1830?style=flat-square&logo=python&logoColor=FFD43B"></a>
+<a href="https://orcid.org/0000-0002-7140-8359"><img alt="ORCID 0000-0002-7140-8359" src="https://img.shields.io/badge/-ORCID-0e1830?style=flat-square&logo=orcid&logoColor=A6CE39"></a>
+<a href="https://scholar.google.com/citations?user=51FSv-cAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/-Scholar-0e1830?style=flat-square&logo=googlescholar&logoColor=8AB4F8"></a>
+<a href="mailto:livio.antonielli@gmail.com"><img alt="Email Livio" src="https://img.shields.io/badge/-Email-0e1830?style=flat-square&logo=gmail&logoColor=F28B82"></a>
+</p>
+<!-- badges:end -->
+
 ## BioFlux in practice
 
 [![Watch BioFlux in practice, 4 min 9 s. The BioFlux title card with bacteria, yeast cells and fungal hyphae.](docs/assets/bioflux-in-practice-thumbnail.webp)](https://ilivius.github.io/iLivius/videos/#bioflux-in-practice)
