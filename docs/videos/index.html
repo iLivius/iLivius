@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0c141d">
-  <meta name="description" content="Explore Livio Antonielli's open-source BioFlux workflows for genome analysis, microbiome profiling and machine learning through five short films.">
+  <meta name="description" content="Watch BioFlux in practice and explore the BacFlux, FunFlux, MetaFlux and TabFlux workflow films.">
   <title>BioFlux video gallery · Livio Antonielli</title>
   <link rel="stylesheet" href="gallery.css">
   <script src="gallery.js" defer></script>
@@ -23,17 +23,23 @@
   </header>
 
   <main class="container">
-    <section class="hero" id="bioflux" aria-labelledby="title">
-      <img class="hero-image" src="covers/river.webp" alt="" width="1280" height="720" fetchpriority="high">
+    <section class="hero" id="bioflux-in-practice" aria-labelledby="title">
+      <img class="hero-image" src="covers/bioflux-in-practice.webp" alt="" width="1280" height="720" fetchpriority="high">
       <div class="hero-copy">
-        <h1 id="title">BioFlux<span class="route-line" aria-hidden="true"></span></h1>
-        <p>Open-source workflows for bacterial and fungal genomics, microbiome profiling and machine learning.</p>
-        <a class="intro-play" href="../assets/bioflux-intro.mp4" data-film="bioflux"
-           data-title="BioFlux intro" data-poster="covers/river.webp">
-          <span class="play-icon" aria-hidden="true"></span>
-          <span>Play the BioFlux intro</span>
-          <span class="intro-duration">0:22</span>
-        </a>
+        <h1 id="title">BioFlux <span class="title-continuation">in practice</span><span class="route-line" aria-hidden="true"></span></h1>
+        <p>From a question about root-associated microbes to bacterial and fungal genome analysis, amplicon and shotgun profiling, and supervised classification.</p>
+        <div class="hero-actions">
+          <a class="intro-play" href="https://github.com/iLivius/iLivius/releases/download/bioflux-in-practice/bioflux-in-practice.mp4"
+             data-film="bioflux-in-practice" data-title="BioFlux in practice"
+             data-poster="covers/bioflux-in-practice.webp" data-source-label="Download MP4"
+             aria-label="Watch BioFlux in practice, 4 minutes 9 seconds">
+            <span class="play-icon" aria-hidden="true"></span>
+            <span>Watch the film</span>
+            <span class="intro-duration">4:09</span>
+          </a>
+          <a id="bioflux" href="../assets/bioflux-intro.mp4" data-film="bioflux"
+             data-title="BioFlux trailer" data-poster="covers/river.webp">Trailer · 0:22</a>
+        </div>
       </div>
     </section>
 
@@ -108,8 +114,10 @@
       <details id="credits">
         <summary>Video credits</summary>
         <dl>
-          <dt>BioFlux intro</dt>
-          <dd>River footage and ambient audio from Google Flow using Veo 3.1 Lite. Closing sky image from ChatGPT Images. Transition, typography and final edit made with Python and FFmpeg.</dd>
+          <dt>BioFlux in practice</dt>
+          <dd>Written and produced by Livio Antonielli with ChatGPT. Illustrations from ChatGPT Images. Animation and editing with Python and FFmpeg. Narration with <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Heart). <a href="https://www.rcsb.org/structure/1YPI">Protein structure (PDB 1YPI)</a> · <a href="https://ilivius.github.io/TabFlux/cfmd/results/">cFMD case study</a></dd>
+          <dt>BioFlux trailer</dt>
+          <dd>River footage and ambient audio from <a href="https://flow.google.com/">Google Flow</a> using Veo 3.1 Lite. Closing sky image from <a href="https://help.openai.com/en/articles/11084440-images-in-chatgpt">ChatGPT Images</a>. Transition, typography and final edit made with Python and <a href="https://ffmpeg.org/">FFmpeg</a>.</dd>
           <dt>BacFlux</dt>
           <dd>Livio Antonielli created the animation using GPT-6.2 Sol max. <a href="https://ilivius.github.io/BacFlux/#the-workflow-at-a-glance">BacFlux metro map and documentation</a></dd>
           <dt>FunFlux and MetaFlux</dt>

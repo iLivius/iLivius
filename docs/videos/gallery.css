@@ -74,6 +74,12 @@ h1 {
   letter-spacing: -.075em;
   line-height: .98;
 }
+.title-continuation {
+  display: block;
+  margin-top: .13em;
+  font-size: .64em;
+  letter-spacing: -.055em;
+}
 .route-line {
   position: relative;
   display: block;
@@ -96,6 +102,8 @@ h1 {
   background: #20243b;
 }
 .hero-copy p { max-width: 31rem; margin: 0 0 1.35rem; color: #dce9f5; font-size: clamp(1rem, 1.7vw, 1.2rem); line-height: 1.5; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.1rem; }
+.hero-actions [data-film="bioflux"] { font-size: .9rem; }
 .intro-play {
   display: inline-flex;
   min-height: 2.9rem;

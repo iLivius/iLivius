@@ -87,7 +87,7 @@ function openFilm(link, play) {
     currentVideo = video;
     loop.checked = false;
     loop.parentElement.hidden = false;
-    sourceLink.textContent = "Open MP4";
+    sourceLink.textContent = film.sourceLabel ?? "Open MP4";
     addChapters(video, biofluxChapters[film.film] ?? []);
   }
 

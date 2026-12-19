@@ -1,5 +1,14 @@
 // Chapter timings and titles from the original MP4s.
 const biofluxChapters = {
+  "bioflux-in-practice": [
+    [0.0, "Where microbes live"],
+    [18.0, "A question below ground"],
+    [41.6, "BacFlux · Bacterial genomes"],
+    [82.6, "FunFlux · Fungal genomes"],
+    [125.6, "MetaFlux · Microbiome profiles"],
+    [167.6, "TabFlux · Microbiome classification"],
+    [220.6, "Explore BioFlux"]
+  ],
   "bacflux": [
     [
       0.0,
