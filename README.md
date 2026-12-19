@@ -31,11 +31,37 @@ The same cereal crop shows contrasting growth across two illustrative plots. I u
 
 ## Workflows
 
-| Workflow | Start with | What you get | Video |
-| --- | --- | --- | --- |
-| [BacFlux](https://github.com/iLivius/BacFlux) | Bacterial isolate reads or an assembly | A quality-checked, annotated bacterial genome | [Animation · 3:37](https://ilivius.github.io/iLivius/videos/#bacflux) |
-| [FunFlux](https://github.com/iLivius/FunFlux) | Fungal isolate reads or an assembly | An assembly report and annotated fungal genes | [Animation · 2:36](https://ilivius.github.io/iLivius/videos/#funflux) |
-| [MetaFlux](https://github.com/iLivius/MetaFlux) | Amplicon or shotgun metagenomic reads | Taxonomic profiles of microbial communities | [Animation · 4:40](https://ilivius.github.io/iLivius/videos/#metaflux) |
-| [TabFlux](https://github.com/iLivius/TabFlux) | A feature table and sample class labels | A classifier and estimates of feature importance | [Case study · 4:32](https://ilivius.github.io/iLivius/videos/#tabflux) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ilivius.github.io/iLivius/videos/#bacflux"><img src="docs/videos/covers/bacflux.webp" alt="BacFlux animation cover" width="100%"></a>
+<h3><a href="https://github.com/iLivius/BacFlux">BacFlux</a>&nbsp;<code>v2.3.0</code></h3>
+Turns bacterial isolate reads or an assembly into a quality-checked, annotated genome.<br><br>
+<a href="https://ilivius.github.io/iLivius/videos/#bacflux">▶ Animation · 3:37</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ilivius.github.io/iLivius/videos/#funflux"><img src="docs/videos/covers/funflux.webp" alt="FunFlux animation cover" width="100%"></a>
+<h3><a href="https://github.com/iLivius/FunFlux">FunFlux</a>&nbsp;<code>v2.1.0</code></h3>
+Turns fungal isolate reads or an assembly into an assembly report and annotated genes.<br><br>
+<a href="https://ilivius.github.io/iLivius/videos/#funflux">▶ Animation · 2:36</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ilivius.github.io/iLivius/videos/#metaflux"><img src="docs/videos/covers/metaflux.webp" alt="MetaFlux animation cover" width="100%"></a>
+<h3><a href="https://github.com/iLivius/MetaFlux">MetaFlux</a>&nbsp;<code>v2.7.0</code></h3>
+Turns amplicon or shotgun metagenomic reads into taxonomic profiles of microbial communities.<br><br>
+<a href="https://ilivius.github.io/iLivius/videos/#metaflux">▶ Animation · 4:40</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ilivius.github.io/iLivius/videos/#tabflux"><img src="docs/videos/covers/tabflux.webp" alt="TabFlux case study cover" width="100%"></a>
+<h3><a href="https://github.com/iLivius/TabFlux">TabFlux</a>&nbsp;<code>v1.6.0</code></h3>
+Turns a feature table and class labels into a classifier with feature importance estimates.<br><br>
+<a href="https://ilivius.github.io/iLivius/videos/#tabflux">▶ Case study · 4:32</a>
+</td>
+</tr>
+</table>
 
-[Detailed BacFlux metro map](https://ilivius.github.io/BacFlux/#the-workflow-at-a-glance) · [BioFlux trailer · 0:22](https://ilivius.github.io/iLivius/videos/#bioflux) · [Video credits](https://ilivius.github.io/iLivius/videos/#credits)
+---
+
+<sub>[Detailed BacFlux metro map](https://ilivius.github.io/BacFlux/#the-workflow-at-a-glance) · [BioFlux trailer · 0:22](https://ilivius.github.io/iLivius/videos/#bioflux) · [Video credits](https://ilivius.github.io/iLivius/videos/#credits)</sub>
