@@ -1,6 +1,7 @@
 """Generate the neon metro header (dark + light) as self-contained SVGs.
 Text is outlined to paths so it renders identically on every machine."""
 import sys
+from html import escape
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
@@ -54,6 +55,26 @@ THEMES = {
 }
 
 W, H = 1280, 320
+MOTTOS = [
+    "Curiosity, quantified.",
+    "Evidence is a place to stand.",
+    "Life leaves traces. I write code to read them.",
+    "Data deserve both curiosity and doubt.",
+    "Reading what life writes.",
+    "Find the pattern. Test the story.",
+    "A small sample, a world of questions.",
+    "Code is a way of seeing.",
+    "Life speaks in patterns, and data help us listen.",
+    "Measure carefully. Question freely.",
+    "Making the invisible intelligible.",
+    "Give me a question worth asking and data worth trusting.",
+    "From sequence to understanding.",
+    "In search of patterns that survive a second look.",
+    "There is a universe beneath the surface.",
+    "Reading life through data.",
+]
+MOTTO_SLOT = 6.0
+MOTTO_FADE = 0.45
 WORKFLOWS = [
     ("BacFlux", "bacterial genomes"),
     ("FunFlux", "fungal genomes"),
@@ -61,13 +82,42 @@ WORKFLOWS = [
     ("TabFlux", "machine learning"),
 ]
 
+def motto_style():
+    cycle = len(MOTTOS) * MOTTO_SLOT
+    return (
+        f'.motto-line{{animation:motto-cycle {cycle:g}s linear infinite}}'
+        '@keyframes motto-cycle{'
+        f'0%{{opacity:0}}{MOTTO_FADE / cycle * 100:.8f}%{{opacity:1}}'
+        f'{(MOTTO_SLOT - MOTTO_FADE) / cycle * 100:.8f}%{{opacity:1}}'
+        f'{MOTTO_SLOT / cycle * 100:.8f}%{{opacity:0}}100%{{opacity:0}}}}'
+        '@media (prefers-reduced-motion:reduce){'
+        '.motto-line{animation:none!important;opacity:0!important}'
+        '.motto-first{opacity:1!important}}'
+    )
+
+def motto_paths(t):
+    cycle = len(MOTTOS) * MOTTO_SLOT
+    out = ['<g aria-hidden="true">']
+    for i, line in enumerate(MOTTOS):
+        d, width = text_path(line, 72, 50, 27, "regular", tracking=0.15)
+        if 72 + width >= 960:
+            raise ValueError(f"Motto exceeds available space: {line}")
+        # The first line is already fully visible when the image loads.
+        delay = -((cycle + MOTTO_FADE - i * MOTTO_SLOT) % cycle)
+        classes = "motto-line motto-first" if i == 0 else "motto-line"
+        out.append(f'<path class="{classes}" data-motto="{escape(line, quote=True)}" '
+                   f'd="{d}" fill="{t["chip_text"]}" opacity="{1 if i == 0 else 0}" '
+                   f'style="animation-delay:{delay:.3f}s"/>')
+    out.append('</g>')
+    return "\n".join(out)
+
 def build(theme):
     t = THEMES[theme]
     out = []
     a = out.append
     a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">')
     a('<title id="t">Livio Antonielli</title>')
-    a('<desc id="d">Open-source workflows for bacterial and fungal genomics, microbiome profiling and machine learning. Four metro lines branch out to BacFlux, FunFlux, MetaFlux and TabFlux.</desc>')
+    a('<desc id="d">Curiosity, quantified. Rotating mottos on scientific curiosity and evidence. Open-source workflows for bacterial and fungal genomics, microbiome profiling and machine learning. Four metro lines branch out to BacFlux, FunFlux, MetaFlux and TabFlux.</desc>')
     a('<defs>')
     a(f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg0"]}"/><stop offset="1" stop-color="{t["bg1"]}"/></linearGradient>')
     a(f'<radialGradient id="halo" cx="0.78" cy="0.45" r="0.5"><stop offset="0" stop-color="{t["glow"]}" stop-opacity="{t["glow_op"]}"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>')
@@ -78,11 +128,14 @@ def build(theme):
     a('<style>.pulse{stroke-dasharray:14 900;animation:run 7s linear infinite}'
       '.p1{animation-delay:-1.7s}.p2{animation-delay:-3.4s}.p3{animation-delay:-5.1s}'
       '@keyframes run{from{stroke-dashoffset:914}to{stroke-dashoffset:0}}'
-      '@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}</style>')
+      '@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}'
+      + motto_style() + '</style>')
     # background
     a(f'<rect width="{W}" height="{H}" rx="18" fill="url(#bg)"/>')
     a(f'<rect width="{W}" height="{H}" rx="18" fill="url(#grid)"/>')
     a(f'<rect width="{W}" height="{H}" rx="18" fill="url(#halo)"/>')
+
+    a(motto_paths(t))
 
     # name + tagline
     d, nw = text_path("Livio Antonielli", 72, 132, 78, "display", tracking=-1.2)

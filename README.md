@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/header/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/header/header-light.svg">
-    <img alt="Livio Antonielli. Open-source workflows for bacterial and fungal genomics, microbiome profiling and machine learning: BacFlux, FunFlux, MetaFlux and TabFlux." src="docs/assets/header/header-dark.svg" width="100%">
+    <img alt="Livio Antonielli. Curiosity, quantified. Rotating mottos on scientific curiosity and evidence. Open-source workflows for bacterial and fungal genomics, microbiome profiling and machine learning: BacFlux, FunFlux, MetaFlux and TabFlux." src="docs/assets/header/header-dark.svg" width="100%">
   </picture>
 </a>
 
