@@ -41,9 +41,9 @@ Turns bacterial isolate reads or an assembly into a quality-checked, annotated g
 </td>
 <td width="50%" valign="top">
 <a href="https://ilivius.github.io/iLivius/videos/#funflux"><img src="docs/videos/covers/funflux.webp" alt="FunFlux animation cover" width="100%"></a>
-<h3><a href="https://github.com/iLivius/FunFlux">FunFlux</a>&nbsp;<code>v2.1.0</code></h3>
-Turns fungal isolate reads or an assembly into an assembly report and annotated genes.<br><br>
-<a href="https://ilivius.github.io/iLivius/videos/#funflux">▶ Animation · 2:36</a>
+<h3><a href="https://github.com/iLivius/FunFlux">FunFlux</a>&nbsp;<code>v2.2.0</code></h3>
+Checks fungal assemblies and annotates nuclear and mitochondrial genomes.<br><br>
+<a href="https://ilivius.github.io/iLivius/videos/#funflux">▶ Animation · 5:30</a>
 </td>
 </tr>
 <tr>

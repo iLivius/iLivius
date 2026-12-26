@@ -84,66 +84,28 @@ const biofluxChapters = {
     ]
   ],
   "funflux": [
-    [
-      0.0,
-      "Opening"
-    ],
-    [
-      5.0,
-      "Workflow overview"
-    ],
-    [
-      15.0,
-      "Four ways in"
-    ],
-    [
-      24.0,
-      "Clean and check the reads"
-    ],
-    [
-      36.0,
-      "Build the assembly"
-    ],
-    [
-      47.0,
-      "Screen the draft"
-    ],
-    [
-      59.0,
-      "Polish and deliver the assembly"
-    ],
-    [
-      72.0,
-      "Check assembly quality"
-    ],
-    [
-      83.0,
-      "Place the fungus with ITS"
-    ],
-    [
-      93.0,
-      "Predict genes"
-    ],
-    [
-      106.0,
-      "Annotate predicted genes"
-    ],
-    [
-      119.0,
-      "Screen for antifungal resistance mutations"
-    ],
-    [
-      130.0,
-      "Trace each contig"
-    ],
-    [
-      141.0,
-      "Read the results"
-    ],
-    [
-      150.0,
-      "Closing"
-    ]
+    [0.0, "FunFlux v2.2.0"],
+    [6.0, "Workflow overview"],
+    [23.0, "Four ways in"],
+    [32.0, "Clean and check the reads"],
+    [43.0, "Build the assembly"],
+    [56.0, "Screen the draft"],
+    [68.0, "Polish and deliver the assembly"],
+    [82.0, "One fungus, two genomes"],
+    [94.0, "Keep one copy in the assembly"],
+    [110.0, "Assemble the mitochondrial reads"],
+    [129.0, "Read the genetic code"],
+    [145.0, "Where does a circle begin?"],
+    [154.0, "One gene in ten pieces"],
+    [171.0, "Draw the mitochondrial map"],
+    [210.0, "How well does the annotation match?"],
+    [229.0, "Assess the assembly and examine ITS"],
+    [245.0, "Predict and annotate genes"],
+    [260.0, "Screen for resistance mutations"],
+    [274.0, "Trace each contig"],
+    [286.0, "Read the results"],
+    [308.0, "See how the run finished"],
+    [321.0, "Fungal genome analysis"]
   ],
   "metaflux": [
     [
