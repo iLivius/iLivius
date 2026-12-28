@@ -34,10 +34,10 @@ The same cereal crop shows contrasting growth across two illustrative plots. I u
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ilivius.github.io/iLivius/videos/#bacflux"><img src="docs/videos/covers/bacflux.webp" alt="BacFlux animation cover" width="100%"></a>
-<h3><a href="https://github.com/iLivius/BacFlux">BacFlux</a>&nbsp;<code>v2.3.0</code></h3>
+<a href="https://ilivius.github.io/iLivius/videos/?v=bacflux-2.4.0#bacflux"><img src="docs/videos/covers/bacflux-v2.4.0.webp" alt="BacFlux animation cover" width="100%"></a>
+<h3><a href="https://github.com/iLivius/BacFlux">BacFlux</a>&nbsp;<code>v2.4.0</code></h3>
 Turns bacterial isolate reads or an assembly into a quality-checked, annotated genome.<br><br>
-<a href="https://ilivius.github.io/iLivius/videos/#bacflux">▶ Animation · 3:37</a>
+<a href="https://ilivius.github.io/iLivius/videos/?v=bacflux-2.4.0#bacflux">▶ Animation · 4:54</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://ilivius.github.io/iLivius/videos/?v=funflux-2.2.0#funflux"><img src="docs/videos/covers/funflux.webp" alt="FunFlux animation cover" width="100%"></a>

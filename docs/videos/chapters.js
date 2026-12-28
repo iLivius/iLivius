@@ -10,78 +10,25 @@ const biofluxChapters = {
     [220.6, "Explore BioFlux"]
   ],
   "bacflux": [
-    [
-      0.0,
-      "BacFlux"
-    ],
-    [
-      6.0,
-      "Workflow overview"
-    ],
-    [
-      24.0,
-      "Four ways into BacFlux"
-    ],
-    [
-      33.0,
-      "Check the run before it starts"
-    ],
-    [
-      43.0,
-      "Clean and check the reads"
-    ],
-    [
-      54.0,
-      "Match the Medaka model"
-    ],
-    [
-      70.0,
-      "Build and orient the assembly"
-    ],
-    [
-      80.0,
-      "Screen the contigs"
-    ],
-    [
-      93.0,
-      "Polish and deliver the genome"
-    ],
-    [
-      106.0,
-      "Check quality and assign taxonomy"
-    ],
-    [
-      120.0,
-      "Annotate the genome"
-    ],
-    [
-      133.0,
-      "Screen for resistance and virulence"
-    ],
-    [
-      145.0,
-      "Find plasmids and prophages"
-    ],
-    [
-      157.0,
-      "Assess resistance-gene mobility"
-    ],
-    [
-      171.0,
-      "Predict ecological traits"
-    ],
-    [
-      185.0,
-      "Read the results for each strain"
-    ],
-    [
-      198.0,
-      "See how the run finished"
-    ],
-    [
-      210.0,
-      "BacFlux and BioFlux"
-    ]
+    [0, "BacFlux v2.4.0"],
+    [8, "Workflow overview"],
+    [34, "Four ways into BacFlux"],
+    [46, "Check the run before it starts"],
+    [56, "Clean and check the reads"],
+    [69, "Match the Medaka model"],
+    [90, "Build and orient the assembly"],
+    [102, "Screen the contigs"],
+    [116, "Polish and deliver the genome"],
+    [130, "Check quality and assign taxonomy"],
+    [144, "Annotate the genome"],
+    [158, "Screen for resistance and virulence"],
+    [172, "Find plasmids and prophages"],
+    [186, "Assess resistance-gene mobility"],
+    [200, "One gene, two locations"],
+    [228, "Predict ecological traits"],
+    [251, "Read the results for each strain"],
+    [274, "See how the run finished"],
+    [285, "BacFlux and BioFlux"]
   ],
   "funflux": [
     [0.0, "FunFlux v2.2.0"],
