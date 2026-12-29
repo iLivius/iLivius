@@ -55,70 +55,22 @@ const biofluxChapters = {
     [321.0, "Fungal genome analysis"]
   ],
   "metaflux": [
-    [
-      0.0,
-      "MetaFlux"
-    ],
-    [
-      8.0,
-      "Workflow overview"
-    ],
-    [
-      26.0,
-      "Two ways to profile a sample"
-    ],
-    [
-      38.0,
-      "Prepare the read pairs"
-    ],
-    [
-      62.0,
-      "Read the quality scores"
-    ],
-    [
-      84.0,
-      "Learn the error rates"
-    ],
-    [
-      104.0,
-      "Bring your own error function"
-    ],
-    [
-      117.0,
-      "Check the model before denoising"
-    ],
-    [
-      144.0,
-      "Resolve exact sequence variants"
-    ],
-    [
-      156.0,
-      "Six markers, six references"
-    ],
-    [
-      172.0,
-      "Check the COI assignments"
-    ],
-    [
-      186.0,
-      "Build a 16S ASV tree"
-    ],
-    [
-      199.0,
-      "Clean the shotgun reads"
-    ],
-    [
-      212.0,
-      "Choose a shotgun profiler"
-    ],
-    [
-      250.0,
-      "See where the reads went"
-    ],
-    [
-      270.0,
-      "From sequencing reads to taxonomic profiles"
-    ]
+    [0.0, "MetaFlux"],
+    [8.0, "Workflow overview"],
+    [38.0, "Two ways to profile a sample"],
+    [50.0, "Prepare the read pairs"],
+    [74.0, "Read the quality scores"],
+    [96.0, "Learn the error rates"],
+    [116.0, "Bring your own error function"],
+    [129.0, "Check the model before denoising"],
+    [156.0, "Resolve exact sequence variants"],
+    [168.0, "Six markers, six references"],
+    [184.0, "Check the COI assignments"],
+    [198.0, "Build a 16S ASV tree"],
+    [211.0, "Clean the shotgun reads"],
+    [224.0, "Choose a shotgun profiler"],
+    [262.0, "See where the reads went"],
+    [287.0, "From sequencing reads to taxonomic profiles"]
   ],
   "tabflux": [
     [

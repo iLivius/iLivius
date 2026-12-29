@@ -48,10 +48,10 @@ Checks fungal assemblies and annotates nuclear and mitochondrial genomes.<br><br
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ilivius.github.io/iLivius/videos/#metaflux"><img src="docs/videos/covers/metaflux.webp" alt="MetaFlux animation cover" width="100%"></a>
-<h3><a href="https://github.com/iLivius/MetaFlux">MetaFlux</a>&nbsp;<code>v2.7.0</code></h3>
+<a href="https://ilivius.github.io/iLivius/videos/?v=metaflux-2.7.1#metaflux"><img src="docs/videos/covers/metaflux-v2.7.1.webp" alt="MetaFlux animation cover" width="100%"></a>
+<h3><a href="https://github.com/iLivius/MetaFlux">MetaFlux</a>&nbsp;<code>v2.7.1</code></h3>
 Turns amplicon or shotgun metagenomic reads into taxonomic profiles of microbial communities.<br><br>
-<a href="https://ilivius.github.io/iLivius/videos/#metaflux">▶ Animation · 4:40</a>
+<a href="https://ilivius.github.io/iLivius/videos/?v=metaflux-2.7.1#metaflux">▶ Animation · 4:57</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://ilivius.github.io/iLivius/videos/#tabflux"><img src="docs/videos/covers/tabflux.webp" alt="TabFlux case study cover" width="100%"></a>
