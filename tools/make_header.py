@@ -58,20 +58,17 @@ W, H = 1280, 320
 MOTTOS = [
     "Curiosity, quantified.",
     "Evidence is a place to stand.",
-    "Life leaves traces. I write code to read them.",
     "Data deserve both curiosity and doubt.",
-    "Reading what life writes.",
-    "Find the pattern. Test the story.",
-    "A small sample, a world of questions.",
     "Code is a way of seeing.",
-    "Life speaks in patterns, and data help us listen.",
     "Measure carefully. Question freely.",
     "Making the invisible intelligible.",
-    "Give me a question worth asking and data worth trusting.",
     "From sequence to understanding.",
-    "In search of patterns that survive a second look.",
-    "There is a universe beneath the surface.",
     "Reading life through data.",
+    "Two decades of research shape the workflows I build.",
+    "I benchmark on public data so you can check my work.",
+    "Try it on your data. Tell me what I missed.",
+    "When a new tool improves the analysis, I add it to the workflow.",
+    "When new data, methods or tools change my mind, I update the workflow.",
 ]
 MOTTO_SLOT = 6.0
 MOTTO_FADE = 0.45
@@ -97,11 +94,15 @@ def motto_style():
 
 def motto_paths(t):
     cycle = len(MOTTOS) * MOTTO_SLOT
+    left, baseline = 72, 50
+    size, tracking = 27, 0.15
+    max_width = 960 - left
     out = ['<g aria-hidden="true">']
     for i, line in enumerate(MOTTOS):
-        d, width = text_path(line, 72, 50, 27, "regular", tracking=0.15)
-        if 72 + width >= 960:
-            raise ValueError(f"Motto exceeds available space: {line}")
+        d, width = text_path(line, left, baseline, size, "regular", tracking=tracking)
+        if width > max_width:
+            scale = max_width / width
+            d, _ = text_path(line, left, baseline, size * scale, "regular", tracking=tracking * scale)
         # The first line is already fully visible when the image loads.
         delay = -((cycle + MOTTO_FADE - i * MOTTO_SLOT) % cycle)
         classes = "motto-line motto-first" if i == 0 else "motto-line"
